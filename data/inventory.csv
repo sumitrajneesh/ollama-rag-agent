@@ -1,0 +1,7 @@
+medicine_name,batch_number,quantity,expiry_date,storage_type
+Paracetamol 500mg,PCM-2401,320,2027-03-15,room_temp
+Amoxicillin 500mg,AMX-2389,45,2026-11-20,room_temp
+Insulin Glargine,INS-2502,12,2027-01-10,refrigerated
+Cetirizine 10mg,CTZ-2410,200,2027-06-01,room_temp
+Paracetamol 500mg,PCM-2350,0,2026-08-01,room_temp
+Amoxicillin 500mg,AMX-2275,0,2026-07-15,room_temp

@@ -1,0 +1,20 @@
+Medicine Return and Refund Policy
+
+1. Returns are accepted only for unopened, sealed medicine strips or bottles within 7 days of purchase.
+2. Refrigerated medicines (insulin, certain vaccines) cannot be returned under any circumstances due to cold-chain integrity concerns.
+3. Prescription medicines can only be returned if dispensed in error by the pharmacy staff.
+4. All returns must be verified against the original invoice number before a refund is processed.
+5. Refunds are issued to the original payment method within 5-7 business days.
+6. Expired medicines found on shelves must be removed and logged in the expiry register, not returned to suppliers without prior approval.
+
+Cold Chain Handling SOP
+
+1. Vaccines and insulin must be stored between 2-8 degrees Celsius at all times.
+2. Cold chain breaches exceeding 30 minutes must be logged and the affected batch quarantined for pharmacist review.
+3. Temperature logs must be checked and recorded twice daily by the on-duty pharmacist.
+
+Controlled Substance Dispensing SOP
+
+1. Schedule H1 drugs require a valid prescription with doctor's registration number recorded at time of sale.
+2. A separate register must be maintained for all Schedule H1 and narcotic drug sales, updated same-day.
+3. Any discrepancy in controlled substance stock must be reported to the pharmacist-in-charge within 24 hours.
