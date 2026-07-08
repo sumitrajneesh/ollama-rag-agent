@@ -61,9 +61,6 @@ configured to allow any `localhost:<port>` origin, so this just works).
 
 ## Notes
 
-- `web-ui/` is an unfinished Angular scaffold (default placeholder page, not
-  wired to the API) from an earlier experiment — `react-ui/` is the UI that's
-  actually built out.
 - `api.py` exposes a single `POST /api/chat` endpoint (`{"question": "..."}`
   in, `{"answer": "..."}` out), wrapping the same `build_agent()`/`ask()`
   logic as `agent.py`.
